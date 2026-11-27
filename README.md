@@ -1,26 +1,16 @@
-# Filament issue reproduction template
+# Disabled TagsInput reproduction
 
-A minimal Laravel + Filament application for reproducing bugs you would like to file at [`filamentphp/filament`](https://github.com/filamentphp/filament/issues).
-
-This repository is regenerated automatically from each stable Filament release. Each branch matches the Filament major version it was built against:
-
-- [`3.x`](https://github.com/filamentphp/issue-reproduction-template/tree/3.x) — latest Filament v3 release (maintenance mode)
-- [`4.x`](https://github.com/filamentphp/issue-reproduction-template/tree/4.x) — latest Filament v4 release
-- [`5.x`](https://github.com/filamentphp/issue-reproduction-template/tree/5.x) — latest Filament v5 release
+A minimal reproduction for Filament v5.12.0 based on the [official template](https://github.com/filamentphp/issue-reproduction-template/tree/5.x).
 
 ## Setup
 
-You're on the `5.x` branch. To start a new reproduction project, run:
-
 ```bash
-git clone --branch 5.x https://github.com/filamentphp/issue-reproduction-template.git filament-issue-reproduction
-cd filament-issue-reproduction
-composer setup
-php artisan serve
+git clone https://github.com/BenjaminRayner/filament-tags-input-disabled-placeholder.git
+cd filament-tags-input-disabled-placeholder
+composer setup --no-interaction
+php artisan serve --no-interaction
 ```
 
-`composer setup` installs Composer + npm dependencies, copies `.env.example` to `.env`, generates an app key, migrates and seeds the database, and builds frontend assets.
+Sign in at <http://127.0.0.1:8000/admin> with `test@example.com` / `password`.
 
-Log in at <http://127.0.0.1:8000/admin> with `test@example.com` / `password`.
-
-Add the minimum code needed to reproduce your bug, push your repository, and link it from your Filament issue.
+Open **Tags Input Reproduction** from the sidebar. The disabled field displays the `Example` badge with an empty text input above it. The expected display is just the badge.
